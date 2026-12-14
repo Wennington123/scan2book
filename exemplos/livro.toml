@@ -1,0 +1,51 @@
+# Exemplo real de configuração — troque os caminhos e os intervalos.
+# Cada página do PDF traz duas páginas do livro (scan de livro aberto).
+
+[livro]
+titulo    = "Título do Livro"
+subtitulo = "Subtítulo do livro"
+autores   = "Nome da Organizadora; Nome do Organizador (orgs.)"
+editora   = "Editora"
+ano       = 2020
+pdf       = "~/Downloads/Titulo do Livro.pdf"
+paginas   = 109
+dpi       = 300
+idioma    = "por"
+
+[layout]
+corte_dobra = 18   # px a descartar à direita da dobra (tira a sombra)
+dobra       = 0    # 0 = detectar a coluna da dobra sozinho
+folio_esq   = -4   # fólio da metade esquerda = 2 * página + isto
+folio_dir   = -3   # fólio da metade direita  = 2 * página + isto
+
+[[bloco]]
+nome   = "ficha"
+titulo = "Ficha catalográfica"
+spec   = "2R"
+
+[[bloco]]
+nome   = "prefacio"
+titulo = "Prefácio"
+spec   = "4R,6,7,8,9L"
+
+[[bloco]]
+nome   = "cap1"
+titulo = "1 O Ensino Religioso e a legislação"
+spec   = "9R,10,11,12,13,14,15,16,17,18,19,20,21L"
+
+[[bloco]]
+nome   = "cap2"
+titulo = "2 Abordagens do fenômeno religioso"
+spec   = "21R,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38"
+
+# … um bloco por capítulo, na ordem final do livro
+
+[[bloco]]
+nome   = "cap9"
+titulo = "9 Ensino Religioso e BNCC: o currículo em ação"
+spec   = "95,96,97,98,99,100,101,102,103,104,105,106,107L"
+
+[[bloco]]
+nome   = "autores"
+titulo = "Sobre as autoras e os autores"
+spec   = "107R,108,109"

@@ -1,0 +1,14 @@
+% Ajustes de LaTeX para texto de livro: tabelas compridas um pouco menores e
+% mais espaçadas, e microtipografia (protrusão de pontuação na margem).
+\usepackage{graphicx}
+\usepackage{etoolbox}
+\usepackage{microtype}
+
+\makeatletter
+\@ifpackageloaded{longtable}{%
+  \AtBeginEnvironment{longtable}{\footnotesize}%
+  \setlength{\LTpre}{8pt}%
+  \setlength{\LTpost}{8pt}%
+}{}
+\makeatother
+\renewcommand{\arraystretch}{1.15}

@@ -1,0 +1,48 @@
+# Regras específicas de UM livro. Copie para a raiz do projeto como
+# `regras.toml` (o .gitignore já o exclui — cada livro tem o seu).
+#
+# Só entra aqui o que se repete: grafias que o OCR erra sempre, nomes
+# próprios que o aspell não conhece. Correção de uma frase isolada é
+# trabalho manual, no arquivo .md — não vira regra.
+
+[palavras]
+"religtoso"    = "religioso"
+"religipsa"    = "religiosa"
+"ensino relígioso" = "Ensino Religioso"
+"bnco"         = "BNCC"
+
+# Expressões: ordem importa. Primeiro as que exigem maiúscula, depois a
+# versão minúscula (senão a segunda regra desfaz a primeira).
+[[regex]]
+pat = '(?m)^À partir'
+rep = 'A partir'
+
+[[regex]]
+pat = '(?<=[.!?…] )À partir'
+rep = 'A partir'
+
+[[regex]]
+pat = '\bà partir\b'
+rep = 'a partir'
+
+[[regex]]
+pat = '(?i)\bEnsino Relígioso\b'
+rep = 'Ensino Religioso'
+
+[[regex]]
+pat = '\bCãmara\b'
+rep = 'Câmara'
+
+[[regex]]
+pat = '(?<=\s)&(?=\s)'
+rep = 'e'
+
+[[regex]]
+pat = '\b(\w+)-çlo\b'
+rep = '${1}ção'
+
+# Formas que o aspell acusa mas estão certas (siglas, nomes, estrangeirismos).
+manter = [
+  "bncc", "cne", "mec", "ldb", "ibge", "capes", "inep", "unesco",
+  "scielo", "puc", "usp", "ufjf", "ong", "osc", "pdf", "art", "cap",
+]

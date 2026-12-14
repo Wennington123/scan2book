@@ -1,0 +1,13 @@
+# saídas do pipeline (ficam só na sua máquina)
+/pages/
+/tsv/
+/out/
+/build/
+/progress.txt
+/log.txt
+/livro.toml
+/regras.toml
+/venv/
+__pycache__/
+*.pyc
+*.raw
