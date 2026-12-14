@@ -14,7 +14,7 @@ Esse passo erra às vezes — a lista do que foi trocado é impressa justamente
 para você conferir contra a imagem antes de aceitar.
 
 Uso:
-    venv/bin/python tools/reparar.py out/03-cap2.md [--dry] [--idioma pt]
+    venv/bin/python scripts/reparar.py out/03-cap2.md [--dry] [--idioma pt]
 """
 import re
 import subprocess

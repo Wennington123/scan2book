@@ -2,13 +2,13 @@
 """scan2book — livro escaneado em página dupla → texto, EPUB e PDF.
 
 Comandos:
-    ./scan2book.py init                      # cria livro.toml de exemplo
-    ./scan2book.py render [--de N --ate N]   # PDF → PNG 300 dpi (uma vez)
-    ./scan2book.py ocr [bloco ...]           # PNG → TSV, meia-página por vez
-    ./scan2book.py text [bloco ...]          # TSV → out/NN-bloco.md
-    ./scan2book.py clean [bloco ...]         # regras genéricas + regras.toml
-    ./scan2book.py status                    # o que já existe, o que falta
-    ./scan2book.py doctor                    # confere as dependências
+    scripts/scan2book.py init                      # cria livro.toml de exemplo
+    scripts/scan2book.py render [--de N --ate N]   # PDF → PNG 300 dpi (uma vez)
+    scripts/scan2book.py ocr [bloco ...]           # PNG → TSV, meia-página por vez
+    scripts/scan2book.py text [bloco ...]          # TSV → out/NN-bloco.md
+    scripts/scan2book.py clean [bloco ...]         # regras genéricas + regras.toml
+    scripts/scan2book.py status                    # o que já existe, o que falta
+    scripts/scan2book.py doctor                    # confere as dependências
 
 O arquivo livro.toml define o PDF de origem, o idioma e os blocos (capítulos)
 com o intervalo de páginas no formato "4R,6,7,8,9L" — 4R = metade direita da
@@ -433,7 +433,7 @@ def text(livro, nomes=None):
 
 # ---------------------------------------------------------------- limpeza
 def clean(livro, nomes=None):
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import limpar
     regras_path = os.path.join(livro.raiz, "regras.toml")
     regras = limpar.carrega(regras_path) if os.path.exists(regras_path) else {}

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Monta o livro acabado: markdown único, EPUB e PDF.
 
-    ./montar.py book            # build/livro.md e build/livro-pdf.md
-    ./montar.py epub            # build/<título>.epub (capa + sumário)
-    ./montar.py pdf             # build/<título>.pdf (LaTeX via tectonic)
-    ./montar.py all             # tudo, mais epubcheck se existir
+    scripts/montar.py book            # build/livro.md e build/livro-pdf.md
+    scripts/montar.py epub            # build/<título>.epub (capa + sumário)
+    scripts/montar.py pdf             # build/<título>.pdf (LaTeX via tectonic)
+    scripts/montar.py all             # tudo, mais epubcheck se existir
 
 O EPUB usa o pandoc direto. O PDF passa pelo pandoc + tectonic (XeTeX): o
 LaTeX precisa que as imagens tenham **caminho absoluto** (o tectonic compila
@@ -19,8 +19,8 @@ import subprocess
 import sys
 import tomllib
 
-RAIZ = os.path.dirname(os.path.abspath(__file__))
-TEMPLATES = os.path.join(RAIZ, "templates")
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEMPLATES = os.path.join(RAIZ, "assets")
 
 LANG = {
     "por": ("pt-BR", "portuguese"),

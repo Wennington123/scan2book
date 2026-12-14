@@ -1,5 +1,5 @@
 # Exemplo de patches de um capítulo — copie para a raiz do projeto como
-# patches_cap1.py e rode:  python3 tools/patches.py out/02-cap1.md patches_cap1.py
+# patches_cap1.py e rode:  python3 scripts/patches.py out/02-cap1.md patches_cap1.py
 #
 # Regra de ouro: patch é para o que o OCR vai errar de novo se o capítulo for
 # reprocessado. Correção de frase única, que você já conferiu na imagem, pode

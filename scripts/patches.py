@@ -4,7 +4,7 @@
 Um patch é aplicado ao `.md` já limpo e precisa sobreviver a um novo `text`,
 por isso é um arquivo versionado e não uma edição no texto.
 
-    python3 tools/patches.py out/03-cap1.md patches_cap1.py
+    python3 scripts/patches.py out/03-cap1.md patches_cap1.py
 
 O módulo de patches define `aplicar(texto) -> texto`. O jeito simples:
 

@@ -162,7 +162,7 @@ fólio da metade direita  = 2 · página_pdf − 3
 
 ### 6.1 Regras genéricas (código)
 
-Defeitos que qualquer scan produz, em `tools/limpar.py`:
+Defeitos que qualquer scan produz, em `scripts/limpar.py`:
 
 | Defeito | Exemplo | Correção |
 |---|---|---|
@@ -200,7 +200,7 @@ desfaz a primeira. Por isso `regex` é uma lista de tabelas, não uma tabela.
 
 ## 7. Reparo estatístico das palavras truncadas
 
-O que sobrou do passo 3 ainda tem cara de palavra pela metade. `tools/reparar.py`:
+O que sobrou do passo 3 ainda tem cara de palavra pela metade. `scripts/reparar.py`:
 
 1. toda forma que o aspell não conhece é candidata;
 2. busca no `wordfreq` (lista de frequência do português, 400 mil palavras)

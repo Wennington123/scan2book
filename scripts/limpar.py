@@ -25,7 +25,7 @@ As regras específicas ficam em TOML justamente para não virar código:
     manter = ["bncc", "cne", "mec"]   # aceitas mesmo fora do dicionário
 
 Uso:
-    python3 tools/limpar.py out/02-cap1.md regras.toml
+    python3 scripts/limpar.py out/02-cap1.md regras.toml
 """
 import re
 import subprocess
